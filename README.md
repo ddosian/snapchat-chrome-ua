@@ -1,6 +1,6 @@
 # Snapchat Chrome UA
 
-## Sets Chrome user agent when visiting snapchat.com
+Sets Chrome user agent when visiting snapchat.com
 
 ### Useful links
 
